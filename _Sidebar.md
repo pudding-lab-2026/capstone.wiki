@@ -47,4 +47,11 @@
 </div>
 </details>
 
-[[🏖️ 그룹 회고|그룹-회고]] <br>
+<details>
+<summary> <strong> 🏖️ 그룹 회고 </strong> </summary>
+<div markdown="1">
+
+[[💡 아이디어 연습 세션 회고|아이디어-연습-세션-회고]] <br>
+
+</div>
+</details>
