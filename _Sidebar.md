@@ -16,7 +16,14 @@
 
 ## 그룹 기록
 
-[[📢 발표 자료|발표-자료]] <br>
+<details>
+<summary> <strong> 📢 발표 자료 </strong> </summary>
+<div markdown="1">
+
+[[🎤 아이디어 연습 세션 발표|아이디어-연습-세션-발표]] <br>
+
+</div>
+</details>
 
 <details open>
 <summary> <strong> 📑 회의록 </strong> </summary>
