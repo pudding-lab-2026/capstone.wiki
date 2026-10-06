@@ -6,10 +6,11 @@
 ## 그룹 기록
 
 <details>
-<summary> <strong> 📢 발표 자료 </strong> </summary>
+<summary> <strong> 📢 발표 자료 / 마일스톤 제출물 </strong> </summary>
 <div markdown="1">
 
 [[🎤 아이디어 연습 세션 발표|아이디어-연습-세션-발표]] <br>
+[[📌 Milestone 1 문제 구체화|마일스톤-1-문제-구체화]] <br>
 
 </div>
 </details>
