@@ -6,14 +6,21 @@
 ## 그룹 기록
 
 <details>
-<summary> <strong> 📢 발표 자료 / 마일스톤 제출물 </strong> </summary>
+<summary> <strong> 📢 발표 자료 </strong> </summary>
 <div markdown="1">
+
 [[🎤 클리어 Elevator Pitch|클리어-Elevator-Pitch]] <br>
 [[🎤 아이디어 연습 세션 발표|아이디어-연습-세션-발표]] <br>
+
+</div>
+</details>
+
+<details>
+<summary> <strong> 📌 마일스톤 제출물 </strong> </summary>
+<div markdown="1">
+
 [[📌 Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
 [[📌 Milestone 1 문제 구체화|마일스톤-1-문제-구체화]] <br>
-
-
 
 </div>
 </details>
