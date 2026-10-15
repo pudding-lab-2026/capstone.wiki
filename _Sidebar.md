@@ -21,6 +21,7 @@
 
 <strong> 🎤 Elevator Pitch 준비 </strong> <br>
 <!-- meeting-notes -->
+[[Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
 [[클리어 Elevator Pitch|클리어-Elevator-Pitch]] <br>
 [[2026-10-12 회의록|2026-10-12-회의록]] <br>
 [[2026-10-10 해커톤 2차 회의록|2026-10-10-해커톤-2차-회의록]] <br>
