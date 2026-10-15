@@ -8,9 +8,12 @@
 <details>
 <summary> <strong> 📢 발표 자료 / 마일스톤 제출물 </strong> </summary>
 <div markdown="1">
-
+[[🎤 클리어 Elevator Pitch|클리어-Elevator-Pitch]] <br>
 [[🎤 아이디어 연습 세션 발표|아이디어-연습-세션-발표]] <br>
+[[📌 Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
 [[📌 Milestone 1 문제 구체화|마일스톤-1-문제-구체화]] <br>
+
+
 
 </div>
 </details>
@@ -21,8 +24,6 @@
 
 <strong> 🎤 Elevator Pitch 준비 </strong> <br>
 <!-- meeting-notes -->
-[[Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
-[[클리어 Elevator Pitch|클리어-Elevator-Pitch]] <br>
 [[2026-10-12 회의록|2026-10-12-회의록]] <br>
 [[2026-10-10 해커톤 2차 회의록|2026-10-10-해커톤-2차-회의록]] <br>
 [[2026-10-08 미니회의 회의록|2026-10-08-미니회의-회의록]] <br>
