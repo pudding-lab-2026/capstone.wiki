@@ -29,9 +29,11 @@
 <summary> <strong> 📑 회의록 </strong> </summary>
 <div markdown="1">
 
-<strong> 🎤 Elevator Pitch 준비 </strong> <br>
+<strong> 🚀 중간 발표 준비 </strong> <br>
 <!-- meeting-notes -->
 [[2026-10-26 회의록|2026-10-26-회의록]] <br>
+
+<strong> 🎤 Elevator Pitch 준비 </strong> <br>
 [[2026-10-12 회의록|2026-10-12-회의록]] <br>
 [[2026-10-10 해커톤 2차 회의록|2026-10-10-해커톤-2차-회의록]] <br>
 [[2026-10-08 미니회의 회의록|2026-10-08-미니회의-회의록]] <br>
