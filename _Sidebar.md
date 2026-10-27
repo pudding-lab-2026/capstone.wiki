@@ -31,6 +31,7 @@
 
 <strong> 🚀 중간 발표 준비 </strong> <br>
 <!-- meeting-notes -->
+[[2026-10-27 미니회의 회의록|2026-10-27-미니회의-회의록]] <br>
 [[2026-10-26 회의록|2026-10-26-회의록]] <br>
 
 <strong> 🎤 Elevator Pitch 준비 </strong> <br>
