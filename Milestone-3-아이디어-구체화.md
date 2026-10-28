@@ -3,8 +3,6 @@
 - **팀**: 푸딩랩
 - **제출일**: 2026.10.28
 
-📎 [원본 PDF 보기](https://github.com/pudding-lab-2026/capstone/blob/main/docs/Milestone-3-아이디어-구체화.pdf)
-
 ---
 
 ## 1. 아이디어 한 문장
