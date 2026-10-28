@@ -19,6 +19,7 @@
 <summary> <strong> 📌 마일스톤 제출물 </strong> </summary>
 <div markdown="1">
 
+[[📌 Milestone 3 아이디어 구체화|Milestone-3-아이디어-구체화]] <br>
 [[📌 Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
 [[📌 Milestone 1 문제 구체화|마일스톤-1-문제-구체화]] <br>
 
@@ -31,7 +32,6 @@
 
 <strong> 🚀 중간 발표 준비 </strong> <br>
 <!-- meeting-notes -->
-[[Milestone 3 아이디어 구체화|Milestone-3-아이디어-구체화]] <br>
 [[2026-10-27 미니회의 회의록|2026-10-27-미니회의-회의록]] <br>
 [[2026-10-26 회의록|2026-10-26-회의록]] <br>
 
