@@ -9,6 +9,7 @@
 <summary> <strong> 📢 발표 자료 </strong> </summary>
 <div markdown="1">
 
+[[🚀 클리어 중간 발표|클리어-중간-발표]] <br>
 [[🎤 클리어 Elevator Pitch|클리어-Elevator-Pitch]] <br>
 [[🎤 아이디어 연습 세션 발표|아이디어-연습-세션-발표]] <br>
 
@@ -32,7 +33,6 @@
 
 <strong> 🛠️ 개발 준비 기간 </strong> <br>
 <!-- meeting-notes -->
-[[클리어 중간 발표|클리어-중간-발표]] <br>
 [[2026-11-23 회의록|2026-11-23-회의록]] <br>
 
 <strong> 🚀 중간 발표 준비 </strong> <br>
