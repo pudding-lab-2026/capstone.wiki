@@ -78,6 +78,7 @@
 <summary> <strong> 🏖️ 그룹 회고 </strong> </summary>
 <div markdown="1">
 
+[[🚀 중간 발표 회고|중간-발표-회고]] <br>
 [[🎤 E.P 발표 회고|Elevator-Pitch-회고]] <br>
 [[💡 아이디어 연습 세션 회고|아이디어-연습-세션-회고]] <br>
 
