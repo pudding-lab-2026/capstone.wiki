@@ -20,6 +20,7 @@
 <summary> <strong> 📌 마일스톤 제출물 </strong> </summary>
 <div markdown="1">
 
+[[📌 Final Report|Final-Report]] <br>
 [[📌 Milestone 3 아이디어 구체화|Milestone-3-아이디어-구체화]] <br>
 [[📌 Milestone 2 경쟁 제품 조사|Milestone-2-경쟁-제품-조사]] <br>
 [[📌 Milestone 1 문제 구체화|마일스톤-1-문제-구체화]] <br>
@@ -33,7 +34,6 @@
 
 <strong> 🛠️ 개발 준비 기간 </strong> <br>
 <!-- meeting-notes -->
-[[Final Report|Final-Report]] <br>
 [[2026-12-15 회의록|2026-12-15-회의록]] <br>
 [[2026-12-01 회의록|2026-12-01-회의록]] <br>
 [[2026-11-23 회의록|2026-11-23-회의록]] <br>
